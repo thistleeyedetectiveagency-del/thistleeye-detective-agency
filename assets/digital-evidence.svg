@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Digital evidence analysis</title>
+  <desc id="desc">A stylised digital evidence screen with connected nodes and a secure lock symbol.</desc>
+  <rect width="900" height="620" fill="#2b2335"/>
+  <path d="M0 110h900M0 220h900M0 330h900M0 440h900M130 0v620M260 0v620M390 0v620M520 0v620M650 0v620M780 0v620" stroke="#eeeaf4" stroke-opacity=".08"/>
+  <path d="M150 425 310 275l145 75 155-170 150 98" fill="none" stroke="#a78ad6" stroke-width="6"/>
+  <g fill="#17131c" stroke="#bca7db" stroke-width="5"><circle cx="150" cy="425" r="18"/><circle cx="310" cy="275" r="18"/><circle cx="455" cy="350" r="18"/><circle cx="610" cy="180" r="18"/><circle cx="760" cy="278" r="18"/></g>
+  <rect x="350" y="105" width="200" height="105" rx="6" fill="#17131c" stroke="#a9acd1" stroke-width="3"/>
+  <path d="M408 105V82a42 42 0 0 1 84 0v23" fill="none" stroke="#a9acd1" stroke-width="12"/>
+  <circle cx="450" cy="157" r="10" fill="#a78ad6"/><path d="M450 167v20" stroke="#a78ad6" stroke-width="8"/>
+  <text x="350" y="540" fill="#eeeaf4" font-family="monospace" font-size="18" letter-spacing="5">VERIFY / PRESERVE / BRIEF</text>
+</svg>

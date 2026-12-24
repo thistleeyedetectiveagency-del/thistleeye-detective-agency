@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Surveillance monitoring grid</title>
+  <desc id="desc">A dark monitoring wall with multiple observation frames and a soft purple signal line.</desc>
+  <rect width="900" height="620" fill="#17131c"/>
+  <g fill="#2b2335" stroke="#a9acd1" stroke-opacity=".34" stroke-width="2">
+    <rect x="75" y="70" width="235" height="190"/><rect x="333" y="70" width="235" height="190"/><rect x="591" y="70" width="235" height="190"/>
+    <rect x="75" y="290" width="235" height="190"/><rect x="333" y="290" width="235" height="190"/><rect x="591" y="290" width="235" height="190"/>
+  </g>
+  <g stroke="#a78ad6" stroke-opacity=".5" fill="none">
+    <path d="M95 220 145 155l47 35 66-92M353 220l46-90 57 54 83-65M611 220l55-48 54 33 84-83M95 440l65-72 48 28 77-91M353 440l62-83 42 29 91-104M611 440l53-66 53 39 89-110" stroke-width="5"/>
+  </g>
+  <circle cx="95" cy="95" r="6" fill="#bca7db"/><text x="112" y="101" fill="#aaa4b3" font-family="monospace" font-size="16" letter-spacing="3">LIVE MONITORING</text>
+  <path d="M95 520h720" stroke="#a9acd1" stroke-opacity=".25"/>
+</svg>
