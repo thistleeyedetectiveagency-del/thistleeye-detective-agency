@@ -39,6 +39,11 @@ document.querySelector('#brief-form')?.addEventListener('submit', (event) => {
   const subject = `Confidential brief from ${name}`;
   const body = `Name: ${name}\nBest way to reach: ${contact}\n\nBrief:\n${brief}`;
 
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({
+    event: 'generate_lead',
+    lead_method: 'confidential_brief_form',
+  });
   status.textContent = 'Opening your email app…';
   window.location.href = `mailto:thistleeyedetectiveagency@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });
